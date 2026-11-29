@@ -1,0 +1,6 @@
+out/
+*.o
+*.elf
+*.irx
+obj/
+ee/*_irx.c
